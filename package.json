@@ -1,0 +1,14 @@
+{
+  "name": "lab4-cypress",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "cypress run",
+    "test:math": "cypress run --spec cypress/e2e/math.cy.js",
+    "test:store": "cypress run --spec cypress/e2e/store*.cy.js",
+    "cypress:open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "15.12.0"
+  }
+}
