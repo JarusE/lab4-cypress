@@ -1,3 +1,5 @@
+import { checkStoreAccess } from './store-access'
+
 function storeUrl() {
   return new URL(Cypress.expose('storeUrl'))
 }
@@ -11,6 +13,8 @@ function openStore(route) {
 }
 
 describe('Функціональність магазину OpenCart', () => {
+  before(checkStoreAccess)
+
   it('реєструє нового користувача з унікальною тестовою адресою', () => {
     openStore('account/register')
     cy.contains('#content legend', 'Your Personal Details').should('be.visible')

@@ -1,3 +1,5 @@
+import { checkStoreAccess } from './store-access'
+
 const siteLinks = '#logo a[href], #menu a[href], #top-links a[href], footer a[href], #content a[href]'
 
 function storeUrl() {
@@ -28,6 +30,8 @@ function publicRoutes(links) {
 }
 
 describe('Навігація магазину OpenCart', () => {
+  before(checkStoreAccess)
+
   it('відкриває сторінки з меню, підвала та карти сайту', () => {
     const sitemap = storeUrl()
     sitemap.searchParams.set('route', 'information/sitemap')

@@ -6,6 +6,7 @@
     "test": "cypress run",
     "test:math": "cypress run --spec cypress/e2e/math.cy.js",
     "test:store": "cypress run --spec cypress/e2e/store*.cy.js",
+    "test:demo": "cypress run --expose storeUrl=https://tutorialsninja.com/demo/index.php",
     "cypress:open": "cypress open"
   },
   "devDependencies": {
